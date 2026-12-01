@@ -40,6 +40,7 @@ Documented hands-on web security labs. For each finding I record my notes, the e
 | 30 | [Cross-Site Scripting: reflected XSS into a JavaScript string with single quote and backslash escaped](portswigger/cross-site-scripting/30-reflected-xss-javascript-string-single-quote-backslash-escaped.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 | 31 | [Cross-Site Scripting: reflected XSS into a template literal with angle brackets, single, double quotes, backslash and backticks Unicode-escaped](portswigger/cross-site-scripting/31-reflected-xss-template-literal.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 | 32 | [Cross-Site Scripting: stored XSS into onclick event with angle brackets and double quotes HTML-encoded and single quotes and backslash escaped](portswigger/cross-site-scripting/32-stored-xss-onclick-event.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
+| 33 | [Cross-Site Scripting: stored DOM XSS](portswigger/cross-site-scripting/33-stored-dom-xss.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 
 ## Structure
 
