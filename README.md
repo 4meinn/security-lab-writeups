@@ -46,6 +46,7 @@ Documented hands-on web security labs. For each finding I record my notes, the e
 | 36 | [Cross-Site Scripting: reflected XSS in canonical link tag](portswigger/cross-site-scripting/36-reflected-xss-canonical-link-tag.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 | 37 | [Path Traversal: file path traversal, simple case](portswigger/path-traversal/37-file-path-traversal-simple.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
 | 38 | [Path Traversal: file path traversal, traversal sequences blocked with absolute path bypass](portswigger/path-traversal/38-file-path-traversal-absolute-path-bypass.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
+| 39 | [Path Traversal: file path traversal, traversal sequences stripped non-recursively](portswigger/path-traversal/39-file-path-traversal-sequences-stripped-non-recursively.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
 
 ## Structure
 
