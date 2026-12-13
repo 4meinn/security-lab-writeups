@@ -51,6 +51,7 @@ Documented hands-on web security labs. For each finding I record my notes, the e
 | 41 | [Path Traversal: file path traversal, validation of start of path](portswigger/path-traversal/41-file-path-traversal-validate-start-of-path.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
 | 42 | [Path Traversal: file path traversal, validation of file extension with null byte bypass](portswigger/path-traversal/42-file-path-traversal-null-byte-bypass.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
 | 43 | [Information Disclosure: information disclosure in error messages](portswigger/information-disclosure/43-information-disclosure-in-error-messages.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
+| 44 | [Information Disclosure: source code disclosure via backup files](portswigger/information-disclosure/44-source-code-disclosure-via-backup-files.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
 
 ## Structure
 
