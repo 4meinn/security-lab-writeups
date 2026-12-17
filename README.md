@@ -55,6 +55,7 @@ Documented hands-on web security labs. For each finding I record my notes, the e
 | 45 | [Information Disclosure: information disclosure on debug page](portswigger/information-disclosure/45-information-disclosure-on-debug-page.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
 | 46 | [Information Disclosure: authentication bypass via information disclosure](portswigger/information-disclosure/46-authentication-bypass-via-information-disclosure.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 | 47 | [OS Command Injection: OS command injection, simple case](portswigger/os-command-injection/47-os-command-injection-simple-case.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
+| 48 | [OS Command Injection: blind OS command injection with time delays](portswigger/os-command-injection/48-blind-os-command-injection-time-delays.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 
 ## Structure
 
