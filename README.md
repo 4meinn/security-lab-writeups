@@ -57,6 +57,7 @@ Documented hands-on web security labs. For each finding I record my notes, the e
 | 47 | [OS Command Injection: OS command injection, simple case](portswigger/os-command-injection/47-os-command-injection-simple-case.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
 | 48 | [OS Command Injection: blind OS command injection with time delays](portswigger/os-command-injection/48-blind-os-command-injection-time-delays.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 | 49 | [OS Command Injection: blind OS command injection with output redirection](portswigger/os-command-injection/49-blind-os-command-injection-output-redirection.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
+| 50 | [SSRF: basic SSRF against the local server](portswigger/ssrf/50-basic-ssrf-against-localhost.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
 
 ## Structure
 
