@@ -61,6 +61,7 @@ Documented hands-on web security labs. For each finding I record my notes, the e
 | 51 | [SSRF: basic SSRF against another back-end system](portswigger/ssrf/51-basic-ssrf-against-backend-system.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
 | 52 | [XXE: exploiting XXE using external entities to retrieve files](portswigger/xxe/52-exploiting-xxe-to-retrieve-files.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
 | 53 | [XXE: exploiting XXE to perform SSRF attacks](portswigger/xxe/53-exploiting-xxe-to-perform-ssrf.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
+| 54 | [XXE: exploiting XInclude to retrieve files](portswigger/xxe/54-exploiting-xinclude-to-retrieve-files.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 
 ## Structure
 
