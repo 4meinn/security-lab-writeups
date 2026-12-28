@@ -63,6 +63,7 @@ Documented hands-on web security labs. For each finding I record my notes, the e
 | 53 | [XXE: exploiting XXE to perform SSRF attacks](portswigger/xxe/53-exploiting-xxe-to-perform-ssrf.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
 | 54 | [XXE: exploiting XInclude to retrieve files](portswigger/xxe/54-exploiting-xinclude-to-retrieve-files.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 | 55 | [XXE: exploiting XXE via image file upload](portswigger/xxe/55-exploiting-xxe-via-image-file-upload.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
+| 56 | [XXE: blind XXE exfiltration via malicious external DTD](portswigger/xxe/56-blind-xxe-exfiltration-via-malicious-external-dtd.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 
 ## Structure
 
