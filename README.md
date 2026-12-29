@@ -64,6 +64,7 @@ Documented hands-on web security labs. For each finding I record my notes, the e
 | 54 | [XXE: exploiting XInclude to retrieve files](portswigger/xxe/54-exploiting-xinclude-to-retrieve-files.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 | 55 | [XXE: exploiting XXE via image file upload](portswigger/xxe/55-exploiting-xxe-via-image-file-upload.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 | 56 | [XXE: blind XXE exfiltration via malicious external DTD](portswigger/xxe/56-blind-xxe-exfiltration-via-malicious-external-dtd.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
+| 57 | [XXE: blind XXE data retrieval via error messages](portswigger/xxe/57-blind-xxe-data-retrieval-via-error-messages.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 
 ## Structure
 
