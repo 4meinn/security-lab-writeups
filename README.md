@@ -67,6 +67,7 @@ Documented hands-on web security labs. For each finding I record my notes, the e
 | 57 | [XXE: blind XXE data retrieval via error messages](portswigger/xxe/57-blind-xxe-data-retrieval-via-error-messages.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 | 58 | [XXE: exploiting XXE to retrieve data by repurposing a local DTD](portswigger/xxe/58-exploiting-xxe-repurposing-local-dtd.md) | PortSwigger Web Security Academy | ![Expert](assets/badges/expert.svg) |
 | 59 | [File Upload: remote code execution via web shell upload](portswigger/file-upload/59-rce-via-web-shell-upload.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
+| 60 | [Business Logic: excessive trust in client-side controls](portswigger/business-logic/60-excessive-trust-in-client-side-controls.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
 
 ## Structure
 
