@@ -66,6 +66,7 @@ Documented hands-on web security labs. For each finding I record my notes, the e
 | 56 | [XXE: blind XXE exfiltration via malicious external DTD](portswigger/xxe/56-blind-xxe-exfiltration-via-malicious-external-dtd.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 | 57 | [XXE: blind XXE data retrieval via error messages](portswigger/xxe/57-blind-xxe-data-retrieval-via-error-messages.md) | PortSwigger Web Security Academy | ![Practitioner](assets/badges/practitioner.svg) |
 | 58 | [XXE: exploiting XXE to retrieve data by repurposing a local DTD](portswigger/xxe/58-exploiting-xxe-repurposing-local-dtd.md) | PortSwigger Web Security Academy | ![Expert](assets/badges/expert.svg) |
+| 59 | [File Upload: remote code execution via web shell upload](portswigger/file-upload/59-rce-via-web-shell-upload.md) | PortSwigger Web Security Academy | ![Apprentice](assets/badges/apprentice.svg) |
 
 ## Structure
 
